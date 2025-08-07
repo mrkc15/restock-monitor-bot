@@ -1,0 +1,11 @@
+{
+  "token": "https://discord.com/oauth2/authorize?client_id=1402889543182712933&permissions=1126449662855168&integration_type=0&scope=bot",
+  "channelId": "1402891577126289493",
+  "monitorInterval": "*/5 * * * *",
+  "walmartUrls": [
+    "https://www.walmart.ca/en/ip/1234567890"
+  ],
+  "pokemonCenterUrls": [
+    "https://www.pokemoncenter.com/product/701-12345"
+  ]
+}
